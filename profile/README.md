@@ -48,7 +48,7 @@ on a real Koha before it is released, and its README shows the output it really 
 | **koha-api-client** | Call the Koha REST API from the command line or Python; the token is handled for you | In progress |
 | **koha-opac-snippets** | Tested copy-paste `OPACUserCSS` / `OPACUserJS` customisations, with screenshots | Planned |
 | **koha-install** | One command installs Koha on Ubuntu or Debian | Planned |
-| **koha-health-check** | Diagnose a broken Koha server and get the fix for each problem | Planned |
+| [**koha-health-check**](https://github.com/kohasolutions/koha-health-check) | Diagnose a Koha server in one read-only command and get the fix for each problem; 47 live checks on Koha 26.11 | ✅ Released |
 | [**koha-sql-reports**](https://github.com/kohasolutions/koha-sql-reports) | 18 SQL reports, each run through Koha's own report engine; columns checked on Koha 23.11–26.05 | ✅ Released |
 | [**koha-backup**](https://github.com/kohasolutions/koha-backup) | Scheduled `koha-dump` backups, a monthly restore self-test and encrypted off-site copies; 44 checks on Koha 26.05 | ✅ Released |
 | [**koha-notice-templates**](https://github.com/kohasolutions/koha-notice-templates) | 18 clean, mobile-friendly notices (overdue, hold, checkout, welcome…) in email, SMS and print; 159 checks on Koha 26.05 | ✅ Released |
