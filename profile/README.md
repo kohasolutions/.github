@@ -8,11 +8,9 @@
   </picture>
 </a>
 
-### Empowering Libraries with Smart Digital Solutions
+### Dedicated Koha ILS services and development for libraries worldwide
 
-Building **Modern Koha** — the next generation of intelligent library technology
-
-*AI · Cloud · RFID · Robotics · Automation*
+Empowering libraries with smart digital solutions.
 
 [![Website](https://img.shields.io/badge/Website-kohasolutions.com-0366d6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kohasolutions.com)
 [![Koha Cloud](https://img.shields.io/badge/Koha%20Cloud-myopac.com-6f42c1?style=for-the-badge&logo=icloud&logoColor=white)](https://myopac.com)
@@ -21,7 +19,7 @@ Building **Modern Koha** — the next generation of intelligent library technolo
 <br>
 
 <a href="https://kohasolutions.com">
-  <img src="https://cdn.myopac.com/kohasolutions/landing/site/og.webp" alt="Koha Solutions — installation, migration, hosting, RFID and support" width="100%">
+  <img src="cover.png" alt="Koha Solutions: Koha hosting, migration and support" width="100%">
 </a>
 
 </div>
@@ -30,11 +28,24 @@ Building **Modern Koha** — the next generation of intelligent library technolo
 
 ## 👋 About Us
 
-**Koha Solutions** is building **Modern Koha** — a scalable, AI-powered library technology platform that combines **Koha Cloud** with **artificial intelligence, RFID, robotics, and modern automation** to transform traditional libraries into intelligent, automated environments.
+We are a software company dedicated to **Koha**, the open-source library system. We install, host, migrate, support and
+customize it, train your staff, and send fixes back to the Koha project. Founded in 2025, with 9 years of Koha
+development experience, and working online with libraries in any country.
 
-Our goal is to modernize Koha beyond traditional library management software by integrating emerging technologies directly into everyday library operations.
+**Koha services:**
+[Installation](https://kohasolutions.com/koha-installation) ·
+[Data Migration](https://kohasolutions.com/koha-migration) ·
+[Support & Maintenance](https://kohasolutions.com/koha-support) ·
+[Version Upgrades](https://kohasolutions.com/koha-upgrade) ·
+[Customization](https://kohasolutions.com/koha-customization) ·
+[Integrations](https://kohasolutions.com/koha-integrations) ·
+[RFID Integration](https://kohasolutions.com/koha-rfid) ·
+[OPAC Themes](https://kohasolutions.com/koha-opac-themes) ·
+[Multilingual Catalogs](https://kohasolutions.com/koha-multilingual) ·
+[All services](https://kohasolutions.com/koha-services)
 
-The platform is already **operating in production with 20+ libraries**, backed by **about three years** of development and operational experience. We are building on this foundation to expand Modern Koha to libraries and educational institutions globally.
+**Koha community work:** we report and fix bugs in Koha and sign off other developers' patches.
+[See our contributions](https://kohasolutions.com/koha-community-contributions).
 
 ---
 
@@ -46,6 +57,7 @@ on a real Koha before it is released, and its README shows the output it really 
 | Tool | What it does | Status |
 |---|---|---|
 | **Koha API SDKs**: [Python](https://github.com/kohasolutions/koha-api-client) · [TypeScript](https://github.com/kohasolutions/koha-api-client-js) · [PHP](https://github.com/kohasolutions/koha-api-client-php) | Call the Koha REST API from your own code, or from the command line; sign-in and paging are handled for you. [What you can show with them](https://github.com/kohasolutions/koha-api-spec/blob/main/WHAT-YOU-CAN-SHOW.md) · [Compare the three](https://github.com/kohasolutions/koha-api-spec/blob/main/COMPARE.md) | ✅ Released |
+| [**koha-import-check**](https://github.com/kohasolutions/koha-import-check) | Check a MARC file against your own Koha before you import it; it never writes to Koha | ✅ Released |
 | **koha-opac-snippets** | Tested copy-paste `OPACUserCSS` / `OPACUserJS` customisations, with screenshots | Planned |
 | **koha-install** | One command installs Koha on Ubuntu or Debian | Planned |
 | [**koha-health-check**](https://github.com/kohasolutions/koha-health-check) | Diagnose a Koha server in one read-only command and get the fix for each problem; 47 live checks on Koha 26.11 | ✅ Released |
@@ -59,88 +71,16 @@ Practical answers to everyday Koha questions: **[Koha knowledge base](https://ko
 
 ---
 
-## 🚀 What We're Building
-
-### 🤖 AI-Powered Library Tools
-
-- **AI Cataloging** — faster, more accurate bibliographic records ([AI Cataloging Assistant](https://kohasolutions.com/koha-ai-cataloging))
-- **Dewey Decimal Classification (DDC)** — automated subject classification
-- **Intelligent Search & Voice Search** — find resources naturally
-- **Recommendations** — personalized discovery for patrons
-- **Library Assistants** — AI help for staff and users
-- **Data Analysis** — actionable insights from library data
-- **Workflow Automation** — less manual work, more impact
-
-### 📡 RFID Integration
-
-Automating identification, circulation, inventory management, tracking, and self-service workflows. → [RFID Integration](https://kohasolutions.com/koha-rfid)
-
-### 🦾 Robotic Automation
-
-Extending automation into the physical library: automated book sorting, transportation, shelving, and other physical workflows.
-
-### ☁️ Koha Cloud — [myopac.com](https://myopac.com)
-
-Hosted, cloud-based Koha that lets libraries use a complete library system **without managing their own servers, updates, backups, security, hosting, or email infrastructure**.
-
-| Capability | Description |
-|---|---|
-| ☁️ **Fully Hosted** | Secure, reliable cloud hosting managed by our team |
-| 🌐 **Your Own Subdomain & OPAC** | A public catalog running the day you sign up |
-| 📚 **MARC21 + Z39.50** | Cataloging with copy cataloging from external sources |
-| 🔄 **Circulation & Reports** | Holds, fines, acquisitions, serials and reporting |
-| 💾 **Automated Backups & Updates** | Always protected, always up to date |
-| ✉️ **SMTP / Email Infrastructure** | Reliable library notices and communication |
-| 🔔 **Firebase Notifications** | Real-time push notifications |
-| 🔑 **Google Login** | Simple, secure authentication |
-| 🛠️ **Technical Support** | The same team that runs the servers |
-
----
-
-## 🧩 Our Products & Services
+## 🧩 Also From Our Team
 
 | | Product | What it is |
 |---|---|---|
-| ☁️ | [**Koha Cloud**](https://kohasolutions.com/koha-cloud) | Hosted Koha, without the server room |
-| 🎓 | [**Koha Certificate**](https://kohasolutions.com/koha-certificate) | Hands-on Koha certification course for librarians and LIS students, on a live system |
+| ☁️ | [**Koha Cloud**](https://myopac.com) | Our own hosted library system, based on Koha's workflows, with AI search and an AI assistant. We run the server, backups and upgrades. [Python and Node.js SDKs](https://github.com/kohasolutions/koha-cloud-sdk) |
+| 🎓 | [**Koha Certificate**](https://kohasolutions.com/koha-certificate) | Training in Koha for librarians and LIS students, with practical tasks on Koha Cloud and a certificate of completion |
 | 🌐 | [**Custom Website Solutions**](https://kohasolutions.com/custom-website) | Institutional websites and portals integrated with your library catalog |
-| 🛠️ | [**Traditional Koha Services**](https://kohasolutions.com/koha-services) | For libraries running their own server |
 
-**Koha services:**
-[Installation](https://kohasolutions.com/koha-installation) ·
-[Data Migration](https://kohasolutions.com/koha-migration) ·
-[Support & Maintenance](https://kohasolutions.com/koha-support) ·
-[Version Upgrades](https://kohasolutions.com/koha-upgrade) ·
-[RFID Integration](https://kohasolutions.com/koha-rfid) ·
-[Integrations](https://kohasolutions.com/koha-integrations) ·
-[Customization](https://kohasolutions.com/koha-customization) ·
-[OPAC Themes](https://kohasolutions.com/koha-opac-themes) ·
-[Multilingual Catalogs](https://kohasolutions.com/koha-multilingual) ·
-[AI Cataloging Assistant](https://kohasolutions.com/koha-ai-cataloging)
-
----
-
-## 🏗️ Platform Architecture
-
-```
-  ┌────────────────────────────────────────────────┐
-  │                  MODERN KOHA                   │
-  ├───────────┬───────────┬───────────┬────────────┤
-  │    AI     │   RFID    │ Robotics  │ Automation │
-  ├───────────┴───────────┴───────────┴────────────┤
-  │           Koha Cloud (Hosted Koha)             │
-  ├────────────────────────────────────────────────┤
-  │                  Koha ILS Core                 │
-  └────────────────────────────────────────────────┘
-```
-
----
-
-## 🌍 Our Vision
-
-> To build the next generation of library technology: a **Modern Koha ecosystem** where AI, RFID, robotics, cloud infrastructure, and automation work together to make libraries **smarter, more efficient, and increasingly autonomous**.
-
-We aim to transform library management from a **software-centered system** into an **intelligent technology platform** that combines digital services, AI, physical automation, RFID, and robotics.
+Koha is free, open-source library software developed by the worldwide Koha community. Koha Solutions provides Koha
+services and is not part of the Koha community project.
 
 ---
 
@@ -161,7 +101,7 @@ Tell us what your library needs — we reply by email within one working day.
 
 ---
 
-**Koha Solutions** — *Transforming libraries into intelligent, automated environments.*
+**Koha Solutions**: *Empowering libraries with smart digital solutions.*
 
 ⭐ Follow our work and star our repositories to stay updated!
 
