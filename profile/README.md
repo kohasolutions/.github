@@ -45,7 +45,7 @@ on a real Koha before it is released, and its README shows the output it really 
 
 | Tool | What it does | Status |
 |---|---|---|
-| **koha-api-client** | Call the Koha REST API from the command line or Python; the token is handled for you | In progress |
+| **Koha API SDKs**: [Python](https://github.com/kohasolutions/koha-api-client) · [TypeScript](https://github.com/kohasolutions/koha-api-client-js) · [PHP](https://github.com/kohasolutions/koha-api-client-php) | Call the Koha REST API from your own code, or from the command line; sign-in and paging are handled for you. [Compare the three](https://github.com/kohasolutions/koha-api-spec/blob/main/COMPARE.md) | ✅ Released |
 | **koha-opac-snippets** | Tested copy-paste `OPACUserCSS` / `OPACUserJS` customisations, with screenshots | Planned |
 | **koha-install** | One command installs Koha on Ubuntu or Debian | Planned |
 | [**koha-health-check**](https://github.com/kohasolutions/koha-health-check) | Diagnose a Koha server in one read-only command and get the fix for each problem; 47 live checks on Koha 26.11 | ✅ Released |
