@@ -65,9 +65,25 @@ on a real Koha before it is released, and its README shows the output it really 
 | [**koha-backup**](https://github.com/kohasolutions/koha-backup) | Scheduled `koha-dump` backups, a monthly restore self-test and encrypted off-site copies; 44 checks on Koha 26.05 | ✅ Released |
 | [**koha-notice-templates**](https://github.com/kohasolutions/koha-notice-templates) | 18 clean, mobile-friendly notices (overdue, hold, checkout, welcome…) in email, SMS and print; 159 checks on Koha 26.05 | ✅ Released |
 | [**koha-notice-template-builder**](https://github.com/kohasolutions/koha-notice-template-builder) | Build those notices in the browser with your library's colours, eight designs and a live preview | ✅ Released |
-| **koha-csv-to-marc** | Turn a spreadsheet of books into a file Koha imports | Planned |
 
 Practical answers to everyday Koha questions: **[Koha knowledge base](https://kohasolutions.com/knowledge-base)**.
+
+---
+
+## 🌐 Free Tools on Our Website
+
+Free to use in your browser, with no sign-up.
+
+| Tool | What it does |
+|---|---|
+| [Excel and CSV to MARC 21](https://kohasolutions.com/koha-tools/excel-to-marc21) | Turn a spreadsheet of books into a file Koha can import |
+| [MARC file checker](https://kohasolutions.com/koha-tools/marc-file-checker) | Check a MARC file for Koha |
+| [MARC editor](https://kohasolutions.com/koha-tools/marc-editor) | Edit MARC records online |
+| [SQL report generator](https://kohasolutions.com/koha-tools/sql-report-generator) | Build SQL reports for Koha |
+| [Data visualizer](https://kohasolutions.com/koha-tools/data-visualizer) | See your Koha data as charts |
+| [Spine and barcode label maker](https://kohasolutions.com/koha-tools/spine-label-maker) | Make spine and barcode labels |
+
+**[See all free tools →](https://kohasolutions.com/koha-tools)**
 
 ---
 
