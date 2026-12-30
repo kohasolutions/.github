@@ -2,9 +2,9 @@
 
 <a href="https://kohasolutions.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.myopac.com/kohasolutions/brand/2026-12/logo-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.myopac.com/kohasolutions/brand/2026-12/logo.png">
-    <img alt="Koha Solutions" src="https://cdn.myopac.com/kohasolutions/brand/2026-12/logo.png" width="320">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.myopac.com/kohasolutions/brand/2026-12-o/logo-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.myopac.com/kohasolutions/brand/2026-12-o/logo.png">
+    <img alt="Koha Solutions" src="https://cdn.myopac.com/kohasolutions/brand/2026-12-o/logo.png" width="320">
   </picture>
 </a>
 
