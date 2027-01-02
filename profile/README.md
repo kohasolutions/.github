@@ -29,7 +29,7 @@ Empowering libraries with smart digital solutions.
 ## 👋 About Us
 
 We are a software company dedicated to **Koha**, the open-source library system. We install, host, migrate, support and
-customize it, train your staff, and send fixes back to the Koha project. Founded in 2025, with 9 years of Koha
+customize it, train your staff, and send fixes back to the Koha project. Founded in 2026, with 9 years of Koha
 development experience, and working online with libraries in any country.
 
 **Koha services:**
